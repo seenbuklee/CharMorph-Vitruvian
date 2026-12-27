@@ -1,278 +1,1277 @@
-Angry_FACS:
-  offs_head: [-0.13949, -0.05408, 0.17805]
-  offs_tail: [-0.13949, -0.05408, 0.22074]
-Circumspect_FACS:
-  offs_head: [-0.25729, -0.02816, 0.16859]
-  offs_tail: [-0.25729, -0.02816, 0.21128]
-Compressed_FACS:
-  offs_head: [-0.26487, -0.02664, 0.24459]
-  offs_tail: [-0.26487, -0.02664, 0.28729]
-DEF-thigh-lateral.L:
-  offs_head: [0.0131, -0.00317, 0.00248]
-  offs_tail: [0.00226, -0.00113, -2.0e-05]
-DEF-thigh-lateral.R:
-  offs_head: [-0.0131, -0.00317, 0.00248]
-  offs_tail: [-0.00226, -0.00113, -2.0e-05]
-DEF-thigh-medial.L:
-  offs_head: [-0.01403, 0.01929, 0.03308]
-  offs_tail: [0.0091, -0.00035, 0.00243]
-DEF-thigh-medial.R:
-  offs_head: [0.01403, 0.01929, 0.03308]
-  offs_tail: [-0.0091, -0.00035, 0.00243]
-Disgusted_FACS:
-  offs_head: [-0.12207, -0.04858, 0.07117]
-  offs_tail: [-0.12207, -0.04858, 0.11387]
-Happy_FACS:
-  offs_head: [-0.24345, -0.0301, 0.03117]
-  offs_tail: [-0.24345, -0.0301, 0.07387]
-Kiss_FACS:
-  offs_head: [-0.12898, -0.05546, 0.14746]
-  offs_tail: [-0.12898, -0.05546, 0.18611]
-Lid.Squint_FACS:
-  offs_head: [-0.00348, -0.00222, -0.00077]
-  offs_tail: [-0.00337, -0.00146, 0.00023]
-MCH-lip-handle.B.L:
-  axis_x: [1.0, -1.0, 0.0]
-  offs_head: [0.00025, -0.00034, -6.0e-05]
-  offs_tail: [0.00032, -0.00035, -9.0e-05]
-MCH-lip-handle.B.R:
-  axis_x: [1.0, 1.0, 0.0]
-  offs_head: [-0.00025, -0.00034, -6.0e-05]
-  offs_tail: [-0.00032, -0.00035, -9.0e-05]
-MCH-thigh-lateral.L:
-  offs_head: [0.00226, -0.00113, -2.0e-05]
-  offs_tail: [0.00248, -0.00111, 4.0e-05]
-MCH-thigh-lateral.R:
-  offs_head: [-0.00226, -0.00113, -2.0e-05]
-  offs_tail: [-0.00248, -0.00111, 4.0e-05]
-MCH-thigh-medial.L:
-  offs_head: [0.0091, -0.00035, 0.00243]
-  offs_tail: [0.00812, -0.00054, 0.00194]
-MCH-thigh-medial.R:
-  offs_head: [-0.0091, -0.00035, 0.00243]
-  offs_tail: [-0.00812, -0.00054, 0.00194]
-Mouth.Left.Right_FACS:
-  offs_head: [0.0, -0.00421, -0.00479]
-  offs_tail: [0.0, -0.00349, -0.00317]
-Mouth.Up.Down_FACS:
-  offs_head: [-0.00764, -0.00886, -0.00118]
-  offs_tail: [-0.00756, -0.00867, 0.00133]
-Oops_FACS:
-  offs_head: [-0.24597, -0.0302, 0.06219]
-  offs_tail: [-0.24597, -0.0302, 0.10488]
-Revulsion_FACS:
-  offs_head: [-0.25098, -0.02944, 0.13671]
-  offs_tail: [-0.25098, -0.02944, 0.1794]
-Sad_FACS:
-  offs_head: [-0.23112, -0.0441, 0.0349]
-  offs_tail: [-0.23112, -0.0441, 0.07759]
-Scared_FACS:
-  offs_head: [-0.12898, -0.05546, 0.10263]
-  offs_tail: [-0.12898, -0.05546, 0.14532]
-Smile.Frown_FACS:
-  offs_head: [0.00655, -0.00876, -0.00144]
-  offs_tail: [0.00707, -0.0081, 0.00125]
-Thinking_FACS:
-  offs_head: [-0.25098, -0.02944, 0.09388]
-  offs_tail: [-0.25098, -0.02944, 0.13657]
-Uncompressed_FACS:
-  offs_head: [-0.25729, -0.02816, 0.21162]
-  offs_tail: [-0.25729, -0.02816, 0.25432]
-aa_02_FACS:
-  offs_head: [0.16654, -0.02244, 0.36743]
-  offs_tail: [0.16654, -0.02244, 0.40402]
+CTRL_C_eye:
+  offs_head: [0.09716, -0.02233, 0.05738]
+  offs_tail: [0.09716, -0.02233, 0.06815]
+CTRL_C_eye_parallelLook:
+  offs_head: [0.11193, -0.00436, 0.02261]
+  offs_tail: [0.11193, -0.00436, 0.03338]
+CTRL_C_eyesAim:
+  offs_head: [-0.00049, -0.28743, 0.03577]
+  offs_tail: [-0.00049, -0.27667, 0.03577]
+CTRL_C_jaw:
+  offs_head: [0.10441, -0.02938, -0.02952]
+  offs_tail: [0.10441, -0.02938, -0.01875]
+CTRL_C_jaw_fwdBack:
+  offs_head: [0.04452, -0.03408, 0.10136]
+  offs_tail: [0.04452, -0.03408, 0.11213]
+CTRL_C_jaw_openExtreme:
+  offs_head: [0.01901, -0.03467, 0.08292]
+  offs_tail: [0.01901, -0.03467, 0.09368]
+CTRL_C_mouth:
+  offs_head: [0.09652, -0.02339, -0.00061]
+  offs_tail: [0.09652, -0.02339, 0.01016]
+CTRL_C_mouth_lipShiftD:
+  offs_head: [0.31697, -0.02931, 0.04515]
+  offs_tail: [0.31697, -0.02931, 0.05592]
+CTRL_C_mouth_lipShiftU:
+  offs_head: [0.31711, -0.02872, 0.04867]
+  offs_tail: [0.31711, -0.02872, 0.05944]
+CTRL_C_mouth_stickyD:
+  offs_head: [0.04416, -0.01556, 0.0083]
+  offs_tail: [0.04416, -0.01556, 0.01907]
+CTRL_C_mouth_stickyU:
+  offs_head: [0.03409, -0.01577, -0.02022]
+  offs_tail: [0.03409, -0.01577, -0.00945]
+CTRL_C_neck_swallow:
+  offs_head: [0.01434, -0.0291, 0.04483]
+  offs_tail: [0.01434, -0.0291, 0.05559]
+CTRL_C_teethD:
+  offs_head: [0.24396, -0.02602, 0.04217]
+  offs_tail: [0.24396, -0.02602, 0.05293]
+CTRL_C_teethU:
+  offs_head: [0.24396, -0.02602, 0.05298]
+  offs_tail: [0.24396, -0.02602, 0.06374]
+CTRL_C_teeth_fwdBackD:
+  offs_head: [0.23742, -0.02602, 0.04215]
+  offs_tail: [0.23742, -0.02602, 0.05292]
+CTRL_C_teeth_fwdBackU:
+  offs_head: [0.23742, -0.02602, 0.05296]
+  offs_tail: [0.23742, -0.02602, 0.06372]
+CTRL_C_tongue_bendTwist:
+  offs_head: [0.16306, -0.02964, -0.01248]
+  offs_tail: [0.16306, -0.02964, -0.00171]
+CTRL_C_tongue_inOut:
+  offs_head: [0.14662, -0.02964, -0.01215]
+  offs_tail: [0.14662, -0.02964, -0.00138]
+CTRL_C_tongue_move:
+  offs_head: [0.15186, -0.02964, -0.01239]
+  offs_tail: [0.15186, -0.02964, -0.00163]
+CTRL_C_tongue_press:
+  offs_head: [0.15744, -0.02964, -0.01371]
+  offs_tail: [0.15744, -0.02964, -0.00294]
+CTRL_C_tongue_roll:
+  offs_head: [0.1683, -0.02964, -0.01371]
+  offs_tail: [0.1683, -0.02964, -0.00294]
+CTRL_C_tongue_thickThin:
+  offs_head: [0.22205, -0.02931, 0.0203]
+  offs_tail: [0.22205, -0.02931, 0.03107]
+CTRL_C_tongue_tipMove:
+  offs_head: [0.17346, -0.02964, -0.01248]
+  offs_tail: [0.17346, -0.02964, -0.00171]
+CTRL_C_tongue_wideNarrow:
+  offs_head: [0.15743, -0.02964, -0.00677]
+  offs_tail: [0.15743, -0.02964, 0.00399]
+CTRL_GUIswitch:
+  offs_head: [0.02338, -0.03403, 0.06779]
+  offs_tail: [0.02338, -0.03403, 0.07856]
+CTRL_L_brow_down:
+  offs_head: [0.12666, -0.00729, 0.04101]
+  offs_tail: [0.12666, -0.00729, 0.05177]
+CTRL_L_brow_lateral:
+  offs_head: [0.15207, -0.00677, 0.03709]
+  offs_tail: [0.15207, -0.00677, 0.04786]
+CTRL_L_brow_raiseIn:
+  offs_head: [0.13032, -0.00943, 0.04757]
+  offs_tail: [0.13032, -0.00943, 0.05834]
+CTRL_L_brow_raiseOut:
+  offs_head: [0.14756, -0.00848, 0.04607]
+  offs_tail: [0.14756, -0.00848, 0.05684]
+CTRL_L_ear_up:
+  offs_head: [0.15572, -0.02416, 0.03432]
+  offs_tail: [0.15572, -0.02416, 0.04509]
+CTRL_L_eye:
+  offs_head: [0.12407, -0.02233, 0.05738]
+  offs_tail: [0.12407, -0.02233, 0.06815]
+CTRL_L_eyeAim:
+  offs_head: [0.03189, -0.28757, 0.03664]
+  offs_tail: [0.03189, -0.2768, 0.03664]
+CTRL_L_eye_blink:
+  offs_head: [0.13664, -0.02233, 0.05891]
+  offs_tail: [0.13664, -0.02233, 0.06967]
+CTRL_L_eye_cheekRaise:
+  offs_head: [0.14493, -0.02416, 0.04432]
+  offs_tail: [0.14493, -0.02416, 0.05509]
+CTRL_L_eye_eyelidD:
+  offs_head: [0.31052, -0.02602, 0.07565]
+  offs_tail: [0.31052, -0.02602, 0.08641]
+CTRL_L_eye_eyelidU:
+  offs_head: [0.31051, -0.02602, 0.08876]
+  offs_tail: [0.31051, -0.02602, 0.09952]
+CTRL_L_eye_faceScrunch:
+  offs_head: [0.30129, -0.02416, 0.09525]
+  offs_tail: [0.30129, -0.02416, 0.10601]
+CTRL_L_eye_lidPress:
+  offs_head: [0.14387, -0.02297, 0.06799]
+  offs_tail: [0.14387, -0.02297, 0.07875]
+CTRL_L_eye_pupil:
+  offs_head: [0.12399, -0.02233, 0.0675]
+  offs_tail: [0.12399, -0.02233, 0.07827]
+CTRL_L_eye_squintInner:
+  offs_head: [0.1246, -0.02274, 0.04315]
+  offs_tail: [0.1246, -0.02274, 0.05392]
+CTRL_L_eyelashes_tweakerIn:
+  offs_head: [0.28973, -0.02459, 0.08302]
+  offs_tail: [0.28973, -0.02459, 0.09379]
+CTRL_L_eyelashes_tweakerOut:
+  offs_head: [0.29468, -0.02552, 0.08389]
+  offs_tail: [0.29468, -0.02552, 0.09466]
+CTRL_L_jaw_ChinRaiseD:
+  offs_head: [0.10631, -0.0297, -0.02451]
+  offs_tail: [0.10631, -0.0297, -0.01374]
+CTRL_L_jaw_ChinRaiseU:
+  offs_head: [0.10096, -0.03514, -0.02627]
+  offs_tail: [0.10096, -0.03514, -0.0155]
+CTRL_L_jaw_chinCompress:
+  offs_head: [0.12251, -0.0329, -0.03385]
+  offs_tail: [0.12251, -0.0329, -0.02309]
+CTRL_L_jaw_clench:
+  offs_head: [0.03817, -0.0348, 0.1007]
+  offs_tail: [0.03817, -0.0348, 0.11147]
+CTRL_L_mouth_corner:
+  offs_head: [0.33196, -0.02931, 0.04716]
+  offs_tail: [0.33196, -0.02931, 0.05793]
+CTRL_L_mouth_cornerDepress:
+  offs_head: [0.11862, -0.02602, -0.00375]
+  offs_tail: [0.11862, -0.02602, 0.00702]
+CTRL_L_mouth_cornerPull:
+  offs_head: [0.11857, -0.02602, 0.00545]
+  offs_tail: [0.11857, -0.02602, 0.01622]
+CTRL_L_mouth_cornerSharpnessD:
+  offs_head: [0.1844, -0.04155, 0.19769]
+  offs_tail: [0.1844, -0.04155, 0.20846]
+CTRL_L_mouth_cornerSharpnessU:
+  offs_head: [0.27799, -0.02931, 0.02293]
+  offs_tail: [0.27799, -0.02931, 0.0337]
+CTRL_L_mouth_dimple:
+  offs_head: [0.12362, -0.02602, 0.00094]
+  offs_tail: [0.12362, -0.02602, 0.0117]
+CTRL_L_mouth_funnelD:
+  offs_head: [0.08225, -0.01674, -0.02009]
+  offs_tail: [0.08225, -0.01674, -0.00932]
+CTRL_L_mouth_funnelU:
+  offs_head: [0.07675, -0.02837, -0.01785]
+  offs_tail: [0.07675, -0.02837, -0.00708]
+CTRL_L_mouth_lipBiteD:
+  offs_head: [0.00321, -0.02659, 0.05608]
+  offs_tail: [0.00321, -0.02659, 0.06684]
+CTRL_L_mouth_lipBiteU:
+  offs_head: [0.05239, 0.01015, -0.01655]
+  offs_tail: [0.05239, 0.01015, -0.00578]
+CTRL_L_mouth_lipSticky:
+  offs_head: [0.04818, -0.03247, -0.01755]
+  offs_tail: [0.04818, -0.03247, -0.00679]
+CTRL_L_mouth_lipsBlow:
+  offs_head: [0.15591, -0.0321, -0.02799]
+  offs_tail: [0.15591, -0.0321, -0.01722]
+CTRL_L_mouth_lipsPressD:
+  offs_head: [0.00497, -0.03277, 0.0554]
+  offs_tail: [0.00497, -0.03277, 0.06616]
+CTRL_L_mouth_lipsPressU:
+  offs_head: [0.05839, -0.01437, -0.04587]
+  offs_tail: [0.05839, -0.01437, -0.0351]
+CTRL_L_mouth_lipsRollD:
+  offs_head: [0.17454, -0.04103, 0.19408]
+  offs_tail: [0.17454, -0.04103, 0.20484]
+CTRL_L_mouth_lipsRollU:
+  offs_head: [0.26393, -0.02931, 0.02293]
+  offs_tail: [0.26393, -0.02931, 0.0337]
+CTRL_L_mouth_lipsTogetherD:
+  offs_head: [0.06276, -0.03517, 0.09963]
+  offs_tail: [0.06276, -0.03517, 0.1104]
+CTRL_L_mouth_lipsTogetherU:
+  offs_head: [0.06864, -0.03559, 0.11947]
+  offs_tail: [0.06864, -0.03559, 0.13024]
+CTRL_L_mouth_lipsTowardsTeethD:
+  offs_head: [0.22406, -0.02603, 0.03569]
+  offs_tail: [0.22406, -0.02603, 0.04646]
+CTRL_L_mouth_lipsTowardsTeethU:
+  offs_head: [0.22406, -0.02603, 0.05207]
+  offs_tail: [0.22406, -0.02603, 0.06284]
+CTRL_L_mouth_lowerLipDepress:
+  offs_head: [0.10191, -0.02964, -0.00836]
+  offs_tail: [0.10191, -0.02964, 0.0024]
+CTRL_L_mouth_pressD:
+  offs_head: [0.08302, -0.03582, 0.10345]
+  offs_tail: [0.08302, -0.03582, 0.11422]
+CTRL_L_mouth_pressU:
+  offs_head: [0.0884, -0.03517, 0.12303]
+  offs_tail: [0.0884, -0.03517, 0.1338]
+CTRL_L_mouth_purseD:
+  offs_head: [0.06214, -0.01375, -0.01963]
+  offs_tail: [0.06214, -0.01375, -0.00887]
+CTRL_L_mouth_purseU:
+  offs_head: [0.06121, -0.01607, -0.00759]
+  offs_tail: [0.06121, -0.01607, 0.00317]
+CTRL_L_mouth_pushPullD:
+  offs_head: [0.21318, -0.04177, 0.20207]
+  offs_tail: [0.21318, -0.04177, 0.21284]
+CTRL_L_mouth_pushPullU:
+  offs_head: [0.21499, -0.04155, 0.21399]
+  offs_tail: [0.21499, -0.04155, 0.22476]
+CTRL_L_mouth_sharpCornerPull:
+  offs_head: [0.11037, -0.02602, 0.00929]
+  offs_tail: [0.11037, -0.02602, 0.02006]
+CTRL_L_mouth_stickyInnerD:
+  offs_head: [0.04512, -0.02879, -0.00104]
+  offs_tail: [0.04512, -0.02879, 0.00973]
+CTRL_L_mouth_stickyInnerU:
+  offs_head: [0.03935, -0.01817, -0.02086]
+  offs_tail: [0.03935, -0.01817, -0.0101]
+CTRL_L_mouth_stickyOuterD:
+  offs_head: [0.05272, -0.0297, -0.00232]
+  offs_tail: [0.05272, -0.0297, 0.00845]
+CTRL_L_mouth_stickyOuterU:
+  offs_head: [0.04631, -0.02121, -0.02045]
+  offs_tail: [0.04631, -0.02121, -0.00969]
+CTRL_L_mouth_stretch:
+  offs_head: [0.1096, -0.02814, -0.00542]
+  offs_tail: [0.1096, -0.02814, 0.00535]
+CTRL_L_mouth_stretchLipsClose:
+  offs_head: [0.10111, -0.02255, 0.02678]
+  offs_tail: [0.10111, -0.02255, 0.03754]
+CTRL_L_mouth_suckBlow:
+  offs_head: [0.16583, -0.02602, 0.012]
+  offs_tail: [0.16583, -0.02602, 0.02276]
+CTRL_L_mouth_thicknessD:
+  offs_head: [0.23707, -0.03092, 0.00626]
+  offs_tail: [0.23707, -0.03092, 0.01702]
+CTRL_L_mouth_thicknessInwardD:
+  offs_head: [0.25033, -0.03092, 0.00626]
+  offs_tail: [0.25033, -0.03092, 0.01702]
+CTRL_L_mouth_thicknessInwardU:
+  offs_head: [0.25059, -0.02931, 0.02293]
+  offs_tail: [0.25059, -0.02931, 0.0337]
+CTRL_L_mouth_thicknessU:
+  offs_head: [0.23733, -0.02931, 0.02293]
+  offs_tail: [0.23733, -0.02931, 0.0337]
+CTRL_L_mouth_tightenD:
+  offs_head: [0.00489, -0.03308, 0.0566]
+  offs_tail: [0.00489, -0.03308, 0.06737]
+CTRL_L_mouth_tightenU:
+  offs_head: [0.00711, -0.03603, 0.07818]
+  offs_tail: [0.00711, -0.03603, 0.08894]
+CTRL_L_mouth_towardsD:
+  offs_head: [0.04113, -0.01437, -0.01828]
+  offs_tail: [0.04113, -0.01437, -0.00751]
+CTRL_L_mouth_towardsU:
+  offs_head: [0.04079, -0.01375, -0.00584]
+  offs_tail: [0.04079, -0.01375, 0.00493]
+CTRL_L_mouth_upperLipRaise:
+  offs_head: [0.10263, -0.02339, 0.0122]
+  offs_tail: [0.10263, -0.02339, 0.02297]
+CTRL_L_neck_mastoidContract:
+  offs_head: [0.03658, -0.03195, 0.06922]
+  offs_tail: [0.03658, -0.03195, 0.07998]
+CTRL_L_neck_stretch:
+  offs_head: [0.03233, -0.0342, 0.07128]
+  offs_tail: [0.03233, -0.0342, 0.08205]
+CTRL_L_nose:
+  offs_head: [0.1045, -0.02233, 0.03788]
+  offs_tail: [0.1045, -0.02233, 0.04864]
+CTRL_L_nose_nasolabialDeepen:
+  offs_head: [0.28384, -0.02602, 0.05439]
+  offs_tail: [0.28384, -0.02602, 0.06516]
+CTRL_L_nose_wrinkleUpper:
+  offs_head: [0.12869, -0.00927, 0.02963]
+  offs_tail: [0.12869, -0.00927, 0.0404]
+CTRL_R_brow_down:
+  offs_head: [0.10713, -0.00621, 0.04099]
+  offs_tail: [0.10713, -0.00621, 0.05176]
+CTRL_R_brow_lateral:
+  offs_head: [0.08329, -0.00356, 0.03125]
+  offs_tail: [0.08329, -0.00356, 0.04202]
+CTRL_R_brow_raiseIn:
+  offs_head: [0.10678, -0.00461, 0.04239]
+  offs_tail: [0.10678, -0.00461, 0.05316]
+CTRL_R_brow_raiseOut:
+  offs_head: [0.08995, -0.00515, 0.03678]
+  offs_tail: [0.08995, -0.00515, 0.04755]
+CTRL_R_ear_up:
+  offs_head: [0.05359, -0.00706, 0.00437]
+  offs_tail: [0.05359, -0.00706, 0.01514]
+CTRL_R_eye:
+  offs_head: [0.08742, -0.00643, 0.01595]
+  offs_tail: [0.08742, -0.00643, 0.02671]
+CTRL_R_eyeAim:
+  offs_head: [-0.03159, -0.2872, 0.03664]
+  offs_tail: [-0.03159, -0.27644, 0.03664]
+CTRL_R_eye_blink:
+  offs_head: [0.07545, -0.00346, 0.01519]
+  offs_tail: [0.07545, -0.00346, 0.02595]
+CTRL_R_eye_cheekRaise:
+  offs_head: [0.06475, -0.0088, 0.00743]
+  offs_tail: [0.06475, -0.0088, 0.0182]
+CTRL_R_eye_eyelidD:
+  offs_head: [0.23634, -0.02417, 0.07394]
+  offs_tail: [0.23634, -0.02417, 0.0847]
+CTRL_R_eye_eyelidU:
+  offs_head: [0.23634, -0.02417, 0.08702]
+  offs_tail: [0.23634, -0.02417, 0.09779]
+CTRL_R_eye_faceScrunch:
+  offs_head: [0.24605, -0.02416, 0.09525]
+  offs_tail: [0.24605, -0.02416, 0.10601]
+CTRL_R_eye_lidPress:
+  offs_head: [0.0697, -0.00398, 0.01774]
+  offs_tail: [0.0697, -0.00398, 0.02851]
+CTRL_R_eye_pupil:
+  offs_head: [0.08865, -0.00343, 0.02048]
+  offs_tail: [0.08865, -0.00343, 0.03124]
+CTRL_R_eye_squintInner:
+  offs_head: [0.07033, -0.02053, 0.04241]
+  offs_tail: [0.07033, -0.02053, 0.05317]
+CTRL_R_eyelashes_tweakerIn:
+  offs_head: [0.25762, -0.02416, 0.08263]
+  offs_tail: [0.25762, -0.02416, 0.0934]
+CTRL_R_eyelashes_tweakerOut:
+  offs_head: [0.25235, -0.02417, 0.08262]
+  offs_tail: [0.25235, -0.02417, 0.09338]
+CTRL_R_jaw_ChinRaiseD:
+  offs_head: [0.1007, -0.0297, -0.02451]
+  offs_tail: [0.1007, -0.0297, -0.01374]
+CTRL_R_jaw_ChinRaiseU:
+  offs_head: [0.09558, -0.03507, -0.02552]
+  offs_tail: [0.09558, -0.03507, -0.01476]
+CTRL_R_jaw_chinCompress:
+  offs_head: [0.07246, -0.03409, -0.02098]
+  offs_tail: [0.07246, -0.03409, -0.01022]
+CTRL_R_jaw_clench:
+  offs_head: [0.09564, -0.01674, -0.02917]
+  offs_tail: [0.09564, -0.01674, -0.01841]
+CTRL_R_mouth_corner:
+  offs_head: [0.30236, -0.02784, 0.04588]
+  offs_tail: [0.30236, -0.02784, 0.05665]
+CTRL_R_mouth_cornerDepress:
+  offs_head: [0.07394, -0.02339, -0.00425]
+  offs_tail: [0.07394, -0.02339, 0.00652]
+CTRL_R_mouth_cornerPull:
+  offs_head: [0.07443, -0.02166, 0.00413]
+  offs_tail: [0.07443, -0.02166, 0.0149]
+CTRL_R_mouth_cornerSharpnessD:
+  offs_head: [0.17844, -0.04155, 0.19769]
+  offs_tail: [0.17844, -0.04155, 0.20846]
+CTRL_R_mouth_cornerSharpnessU:
+  offs_head: [0.27193, -0.02931, 0.02293]
+  offs_tail: [0.27193, -0.02931, 0.0337]
+CTRL_R_mouth_dimple:
+  offs_head: [0.06939, -0.0218, -0.00032]
+  offs_tail: [0.06939, -0.0218, 0.01045]
+CTRL_R_mouth_funnelD:
+  offs_head: [0.06901, -0.01445, -0.01976]
+  offs_tail: [0.06901, -0.01445, -0.009]
+CTRL_R_mouth_funnelU:
+  offs_head: [0.06827, -0.01607, -0.00756]
+  offs_tail: [0.06827, -0.01607, 0.0032]
+CTRL_R_mouth_lipBiteD:
+  offs_head: [0.05628, -0.01637, -0.00594]
+  offs_tail: [0.05628, -0.01637, 0.00483]
+CTRL_R_mouth_lipBiteU:
+  offs_head: [0.0468, 0.01015, -0.0166]
+  offs_tail: [0.0468, 0.01015, -0.00583]
+CTRL_R_mouth_lipSticky:
+  offs_head: [0.02962, -0.00768, -0.00339]
+  offs_tail: [0.02962, -0.00768, 0.00737]
+CTRL_R_mouth_lipsBlow:
+  offs_head: [0.15167, -0.0321, -0.02799]
+  offs_tail: [0.15167, -0.0321, -0.01722]
+CTRL_R_mouth_lipsPressD:
+  offs_head: [0.00721, -0.02989, 0.05571]
+  offs_tail: [0.00721, -0.02989, 0.06647]
+CTRL_R_mouth_lipsPressU:
+  offs_head: [0.05015, -0.0121, -0.04471]
+  offs_tail: [0.05015, -0.0121, -0.03394]
+CTRL_R_mouth_lipsRollD:
+  offs_head: [0.25862, -0.03092, 0.00626]
+  offs_tail: [0.25862, -0.03092, 0.01702]
+CTRL_R_mouth_lipsRollU:
+  offs_head: [0.25907, -0.02931, 0.02293]
+  offs_tail: [0.25907, -0.02931, 0.0337]
+CTRL_R_mouth_lipsTogetherD:
+  offs_head: [0.05749, -0.03471, 0.09716]
+  offs_tail: [0.05749, -0.03471, 0.10793]
+CTRL_R_mouth_lipsTogetherU:
+  offs_head: [0.05933, -0.03749, 0.11858]
+  offs_tail: [0.05933, -0.03749, 0.12935]
+CTRL_R_mouth_lipsTowardsTeethD:
+  offs_head: [0.21722, -0.02603, 0.03571]
+  offs_tail: [0.21722, -0.02603, 0.04648]
+CTRL_R_mouth_lipsTowardsTeethU:
+  offs_head: [0.21722, -0.02603, 0.05203]
+  offs_tail: [0.21722, -0.02603, 0.0628]
+CTRL_R_mouth_lowerLipDepress:
+  offs_head: [0.08874, -0.02848, -0.00966]
+  offs_tail: [0.08874, -0.02848, 0.0011]
+CTRL_R_mouth_pressD:
+  offs_head: [0.07633, -0.03545, 0.10129]
+  offs_tail: [0.07633, -0.03545, 0.11206]
+CTRL_R_mouth_pressU:
+  offs_head: [0.07884, -0.03646, 0.12246]
+  offs_tail: [0.07884, -0.03646, 0.13323]
+CTRL_R_mouth_purseD:
+  offs_head: [0.04858, -0.01426, -0.01853]
+  offs_tail: [0.04858, -0.01426, -0.00776]
+CTRL_R_mouth_purseU:
+  offs_head: [0.04807, -0.01439, -0.00628]
+  offs_tail: [0.04807, -0.01439, 0.00448]
+CTRL_R_mouth_pushPullD:
+  offs_head: [0.20007, -0.04155, 0.2]
+  offs_tail: [0.20007, -0.04155, 0.21077]
+CTRL_R_mouth_pushPullU:
+  offs_head: [0.29363, -0.02931, 0.02091]
+  offs_tail: [0.29363, -0.02931, 0.03168]
+CTRL_R_mouth_sharpCornerPull:
+  offs_head: [0.08257, -0.02193, 0.0081]
+  offs_tail: [0.08257, -0.02193, 0.01886]
+CTRL_R_mouth_stickyInnerD:
+  offs_head: [0.03648, -0.01556, 0.0083]
+  offs_tail: [0.03648, -0.01556, 0.01907]
+CTRL_R_mouth_stickyInnerU:
+  offs_head: [0.02727, -0.01483, -0.01958]
+  offs_tail: [0.02727, -0.01483, -0.00881]
+CTRL_R_mouth_stickyOuterD:
+  offs_head: [0.02877, -0.01556, 0.0083]
+  offs_tail: [0.02877, -0.01556, 0.01907]
+CTRL_R_mouth_stickyOuterU:
+  offs_head: [0.02262, -0.01208, -0.01752]
+  offs_tail: [0.02262, -0.01208, -0.00675]
+CTRL_R_mouth_stretch:
+  offs_head: [0.08224, -0.02486, -0.00798]
+  offs_tail: [0.08224, -0.02486, 0.00279]
+CTRL_R_mouth_stretchLipsClose:
+  offs_head: [0.09312, -0.02233, 0.02666]
+  offs_tail: [0.09312, -0.02233, 0.03743]
+CTRL_R_mouth_suckBlow:
+  offs_head: [0.02938, -0.01719, 0.00929]
+  offs_tail: [0.02938, -0.01719, 0.02006]
+CTRL_R_mouth_thicknessD:
+  offs_head: [0.23201, -0.03092, 0.00626]
+  offs_tail: [0.23201, -0.03092, 0.01702]
+CTRL_R_mouth_thicknessInwardD:
+  offs_head: [0.24528, -0.03092, 0.00626]
+  offs_tail: [0.24528, -0.03092, 0.01702]
+CTRL_R_mouth_thicknessInwardU:
+  offs_head: [0.24573, -0.02931, 0.02293]
+  offs_tail: [0.24573, -0.02931, 0.0337]
+CTRL_R_mouth_thicknessU:
+  offs_head: [0.23246, -0.02931, 0.02293]
+  offs_tail: [0.23246, -0.02931, 0.0337]
+CTRL_R_mouth_tightenD:
+  offs_head: [0.00346, -0.03339, 0.05576]
+  offs_tail: [0.00346, -0.03339, 0.06652]
+CTRL_R_mouth_tightenU:
+  offs_head: [0.069, -0.01437, -0.0459]
+  offs_tail: [0.069, -0.01437, -0.03513]
+CTRL_R_mouth_towardsD:
+  offs_head: [0.02882, -0.0121, -0.01709]
+  offs_tail: [0.02882, -0.0121, -0.00632]
+CTRL_R_mouth_towardsU:
+  offs_head: [0.02708, -0.01357, -0.00571]
+  offs_tail: [0.02708, -0.01357, 0.00505]
+CTRL_R_mouth_upperLipRaise:
+  offs_head: [0.09078, -0.0227, 0.01188]
+  offs_tail: [0.09078, -0.0227, 0.02264]
+CTRL_R_neck_mastoidContract:
+  offs_head: [0.01155, -0.03288, 0.06374]
+  offs_tail: [0.01155, -0.03288, 0.07451]
+CTRL_R_neck_stretch:
+  offs_head: [0.01549, -0.0333, 0.06783]
+  offs_tail: [0.01549, -0.0333, 0.0786]
+CTRL_R_nose:
+  offs_head: [0.08987, -0.02233, 0.03788]
+  offs_tail: [0.08987, -0.02233, 0.04864]
+CTRL_R_nose_nasolabialDeepen:
+  offs_head: [0.26235, -0.02602, 0.05439]
+  offs_tail: [0.26235, -0.02602, 0.06516]
+CTRL_R_nose_wrinkleUpper:
+  offs_head: [0.1013, -0.00395, 0.02423]
+  offs_tail: [0.1013, -0.00395, 0.035]
+CTRL_convergenceSwitch:
+  offs_head: [-0.01116, -0.32256, 0.03577]
+  offs_tail: [-0.01116, -0.31179, 0.03577]
+CTRL_expressions:
+  offs_head: [0.00032, -0.02113, 0.04126]
+  offs_tail: [0.00032, -0.02113, 0.05202]
+CTRL_faceGUI:
+  offs_head: [0.02338, -0.03403, 0.06779]
+  offs_tail: [0.02338, -0.03403, 0.07856]
+CTRL_faceTweakersGUI:
+  offs_head: [0.17889, -0.04155, 0.19328]
+  offs_tail: [0.17889, -0.04155, 0.20404]
+CTRL_lookAtSwitch:
+  offs_head: [0.05386, -0.03146, 0.06563]
+  offs_tail: [0.05386, -0.03146, 0.07639]
+CTRL_neck_digastricUpDown:
+  offs_head: [0.0223, -0.03057, 0.06038]
+  offs_tail: [0.0223, -0.03057, 0.07115]
+CTRL_neck_throatExhaleInhale:
+  offs_head: [0.01888, -0.031, 0.0594]
+  offs_tail: [0.01888, -0.031, 0.07017]
+CTRL_neck_throatUpDown:
+  offs_head: [0.02772, -0.02952, 0.06109]
+  offs_tail: [0.02772, -0.02952, 0.07186]
+CTRL_rigLogic:
+  offs_head: [0.00125, -0.01945, 0.03565]
+  offs_tail: [0.00125, -0.01945, 0.04641]
+CTRL_rigLogicSwitch:
+  offs_head: [0.0713, -0.03204, 0.07837]
+  offs_tail: [0.0713, -0.03204, 0.08914]
+FRM_C_eye:
+  offs_head: [0.09716, -0.02233, 0.05738]
+  offs_tail: [0.09716, -0.02233, 0.06815]
+FRM_C_eye_parallelLook:
+  offs_head: [0.11193, -0.00436, 0.02261]
+  offs_tail: [0.11193, -0.00436, 0.03338]
+FRM_C_jaw:
+  offs_head: [0.10441, -0.02938, -0.02952]
+  offs_tail: [0.10441, -0.02938, -0.01875]
+FRM_C_jaw_fwdBack:
+  offs_head: [0.04452, -0.03408, 0.10136]
+  offs_tail: [0.04452, -0.03408, 0.11213]
+FRM_C_jaw_openExtreme:
+  offs_head: [0.01901, -0.03467, 0.08292]
+  offs_tail: [0.01901, -0.03467, 0.09368]
+FRM_C_mouth:
+  offs_head: [0.09652, -0.02339, -0.00061]
+  offs_tail: [0.09652, -0.02339, 0.01016]
+FRM_C_mouth_lipShiftD:
+  offs_head: [0.31697, -0.02931, 0.04515]
+  offs_tail: [0.31697, -0.02931, 0.05592]
+FRM_C_mouth_lipShiftU:
+  offs_head: [0.31711, -0.02872, 0.04867]
+  offs_tail: [0.31711, -0.02872, 0.05944]
+FRM_C_mouth_stickyD:
+  offs_head: [0.04416, -0.01556, 0.0083]
+  offs_tail: [0.04416, -0.01556, 0.01907]
+FRM_C_mouth_stickyU:
+  offs_head: [0.03409, -0.01577, -0.02022]
+  offs_tail: [0.03409, -0.01577, -0.00945]
+FRM_C_neck_swallow:
+  offs_head: [0.01434, -0.0291, 0.04483]
+  offs_tail: [0.01434, -0.0291, 0.05559]
+FRM_C_teethD:
+  offs_head: [0.24396, -0.02602, 0.04217]
+  offs_tail: [0.24396, -0.02602, 0.05293]
+FRM_C_teethU:
+  offs_head: [0.24396, -0.02602, 0.05298]
+  offs_tail: [0.24396, -0.02602, 0.06374]
+FRM_C_teeth_fwdBackD:
+  offs_head: [0.23742, -0.02602, 0.04215]
+  offs_tail: [0.23742, -0.02602, 0.05292]
+FRM_C_teeth_fwdBackU:
+  offs_head: [0.23742, -0.02602, 0.05296]
+  offs_tail: [0.23742, -0.02602, 0.06372]
+FRM_C_tongue:
+  offs_head: [0.15186, -0.02964, -0.01239]
+  offs_tail: [0.15186, -0.02964, -0.00163]
+FRM_C_tongue_inOut:
+  offs_head: [0.14662, -0.02964, -0.01215]
+  offs_tail: [0.14662, -0.02964, -0.00138]
+FRM_C_tongue_narrowWide:
+  offs_head: [0.15743, -0.02964, -0.00677]
+  offs_tail: [0.15743, -0.02964, 0.00399]
+FRM_C_tongue_press:
+  offs_head: [0.15744, -0.02964, -0.01371]
+  offs_tail: [0.15744, -0.02964, -0.00294]
+FRM_C_tongue_roll:
+  offs_head: [0.16306, -0.02964, -0.01248]
+  offs_tail: [0.16306, -0.02964, -0.00171]
+FRM_C_tongue_roll.001:
+  offs_head: [0.1683, -0.02964, -0.01371]
+  offs_tail: [0.1683, -0.02964, -0.00294]
+FRM_C_tongue_thickThin:
+  offs_head: [0.22205, -0.02931, 0.0203]
+  offs_tail: [0.22205, -0.02931, 0.03107]
+FRM_C_tongue_tip:
+  offs_head: [0.17346, -0.02964, -0.01248]
+  offs_tail: [0.17346, -0.02964, -0.00171]
+FRM_L_brow_down:
+  offs_head: [0.12666, -0.00729, 0.04101]
+  offs_tail: [0.12666, -0.00729, 0.05177]
+FRM_L_brow_lateral:
+  offs_head: [0.15207, -0.00677, 0.03709]
+  offs_tail: [0.15207, -0.00677, 0.04786]
+FRM_L_brow_raiseIn:
+  offs_head: [0.13032, -0.00943, 0.04757]
+  offs_tail: [0.13032, -0.00943, 0.05834]
+FRM_L_brow_raiseOut:
+  offs_head: [0.14756, -0.00848, 0.04607]
+  offs_tail: [0.14756, -0.00848, 0.05684]
+FRM_L_ear_up:
+  offs_head: [0.15572, -0.02416, 0.03432]
+  offs_tail: [0.15572, -0.02416, 0.04509]
+FRM_L_eye:
+  offs_head: [0.12407, -0.02233, 0.05738]
+  offs_tail: [0.12407, -0.02233, 0.06815]
+FRM_L_eye_blink:
+  offs_head: [0.13664, -0.02233, 0.05891]
+  offs_tail: [0.13664, -0.02233, 0.06967]
+FRM_L_eye_border:
+  offs_head: [0.30134, -0.02602, 0.08257]
+  offs_tail: [0.30134, -0.02602, 0.09334]
+FRM_L_eye_cheekRaise:
+  offs_head: [0.14493, -0.02416, 0.04432]
+  offs_tail: [0.14493, -0.02416, 0.05509]
+FRM_L_eye_eyelidD:
+  offs_head: [0.31052, -0.02602, 0.07565]
+  offs_tail: [0.31052, -0.02602, 0.08641]
+FRM_L_eye_eyelidU:
+  offs_head: [0.31051, -0.02602, 0.08876]
+  offs_tail: [0.31051, -0.02602, 0.09952]
+FRM_L_eye_faceScrunch:
+  offs_head: [0.30129, -0.02416, 0.09525]
+  offs_tail: [0.30129, -0.02416, 0.10601]
+FRM_L_eye_lidPress:
+  offs_head: [0.14387, -0.02297, 0.06799]
+  offs_tail: [0.14387, -0.02297, 0.07875]
+FRM_L_eye_pupil:
+  offs_head: [0.12399, -0.02233, 0.0675]
+  offs_tail: [0.12399, -0.02233, 0.07827]
+FRM_L_eye_squintInner:
+  offs_head: [0.1246, -0.02274, 0.04315]
+  offs_tail: [0.1246, -0.02274, 0.05392]
+FRM_L_eyelashes_tweakerIn:
+  offs_head: [0.28973, -0.02459, 0.08302]
+  offs_tail: [0.28973, -0.02459, 0.09379]
+FRM_L_eyelashes_tweakerOut:
+  offs_head: [0.29468, -0.02552, 0.08389]
+  offs_tail: [0.29468, -0.02552, 0.09466]
+FRM_L_jaw_ChinRaiseD:
+  offs_head: [0.10631, -0.0297, -0.02451]
+  offs_tail: [0.10631, -0.0297, -0.01374]
+FRM_L_jaw_ChinRaiseU:
+  offs_head: [0.10096, -0.03514, -0.02627]
+  offs_tail: [0.10096, -0.03514, -0.0155]
+FRM_L_jaw_chinCompress:
+  offs_head: [0.12251, -0.0329, -0.03385]
+  offs_tail: [0.12251, -0.0329, -0.02309]
+FRM_L_jaw_clench:
+  offs_head: [0.03817, -0.0348, 0.1007]
+  offs_tail: [0.03817, -0.0348, 0.11147]
+FRM_L_mouth_corner:
+  offs_head: [0.33196, -0.02931, 0.04716]
+  offs_tail: [0.33196, -0.02931, 0.05793]
+FRM_L_mouth_cornerDepress:
+  offs_head: [0.11862, -0.02602, -0.00375]
+  offs_tail: [0.11862, -0.02602, 0.00702]
+FRM_L_mouth_cornerPull:
+  offs_head: [0.11857, -0.02602, 0.00545]
+  offs_tail: [0.11857, -0.02602, 0.01622]
+FRM_L_mouth_cornerShapnessD:
+  offs_head: [0.1844, -0.04155, 0.19769]
+  offs_tail: [0.1844, -0.04155, 0.20846]
+FRM_L_mouth_cornerShapnessU:
+  offs_head: [0.27799, -0.02931, 0.02293]
+  offs_tail: [0.27799, -0.02931, 0.0337]
+FRM_L_mouth_dimple:
+  offs_head: [0.12362, -0.02602, 0.00094]
+  offs_tail: [0.12362, -0.02602, 0.0117]
+FRM_L_mouth_funnelD:
+  offs_head: [0.08225, -0.01674, -0.02009]
+  offs_tail: [0.08225, -0.01674, -0.00932]
+FRM_L_mouth_funnelU:
+  offs_head: [0.07675, -0.02837, -0.01785]
+  offs_tail: [0.07675, -0.02837, -0.00708]
+FRM_L_mouth_lipBiteD:
+  offs_head: [0.00321, -0.02659, 0.05608]
+  offs_tail: [0.00321, -0.02659, 0.06684]
+FRM_L_mouth_lipBiteU:
+  offs_head: [0.05239, 0.01015, -0.01655]
+  offs_tail: [0.05239, 0.01015, -0.00578]
+FRM_L_mouth_lipSticky:
+  offs_head: [0.04818, -0.03247, -0.01755]
+  offs_tail: [0.04818, -0.03247, -0.00679]
+FRM_L_mouth_lipsBlow:
+  offs_head: [0.15591, -0.0321, -0.02799]
+  offs_tail: [0.15591, -0.0321, -0.01722]
+FRM_L_mouth_lipsPressD:
+  offs_head: [0.00497, -0.03277, 0.0554]
+  offs_tail: [0.00497, -0.03277, 0.06616]
+FRM_L_mouth_lipsPressU:
+  offs_head: [0.05839, -0.01437, -0.04587]
+  offs_tail: [0.05839, -0.01437, -0.0351]
+FRM_L_mouth_lipsRollD:
+  offs_head: [0.17454, -0.04103, 0.19408]
+  offs_tail: [0.17454, -0.04103, 0.20484]
+FRM_L_mouth_lipsRollU:
+  offs_head: [0.26393, -0.02931, 0.02293]
+  offs_tail: [0.26393, -0.02931, 0.0337]
+FRM_L_mouth_lipsTogetherD:
+  offs_head: [0.06276, -0.03517, 0.09963]
+  offs_tail: [0.06276, -0.03517, 0.1104]
+FRM_L_mouth_lipsTogetherU:
+  offs_head: [0.06864, -0.03559, 0.11947]
+  offs_tail: [0.06864, -0.03559, 0.13024]
+FRM_L_mouth_lipsTowardsTeethD:
+  offs_head: [0.22406, -0.02603, 0.03569]
+  offs_tail: [0.22406, -0.02603, 0.04646]
+FRM_L_mouth_lipsTowardsTeethU:
+  offs_head: [0.22406, -0.02603, 0.05207]
+  offs_tail: [0.22406, -0.02603, 0.06284]
+FRM_L_mouth_lowerLipDepress:
+  offs_head: [0.10191, -0.02964, -0.00836]
+  offs_tail: [0.10191, -0.02964, 0.0024]
+FRM_L_mouth_pressD:
+  offs_head: [0.08302, -0.03582, 0.10345]
+  offs_tail: [0.08302, -0.03582, 0.11422]
+FRM_L_mouth_pressU:
+  offs_head: [0.0884, -0.03517, 0.12303]
+  offs_tail: [0.0884, -0.03517, 0.1338]
+FRM_L_mouth_purseD:
+  offs_head: [0.06214, -0.01375, -0.01963]
+  offs_tail: [0.06214, -0.01375, -0.00887]
+FRM_L_mouth_purseU:
+  offs_head: [0.06121, -0.01607, -0.00759]
+  offs_tail: [0.06121, -0.01607, 0.00317]
+FRM_L_mouth_pushPullD:
+  offs_head: [0.21318, -0.04177, 0.20207]
+  offs_tail: [0.21318, -0.04177, 0.21284]
+FRM_L_mouth_pushPullU:
+  offs_head: [0.21499, -0.04155, 0.21399]
+  offs_tail: [0.21499, -0.04155, 0.22476]
+FRM_L_mouth_sharpCornerPull:
+  offs_head: [0.11037, -0.02602, 0.00929]
+  offs_tail: [0.11037, -0.02602, 0.02006]
+FRM_L_mouth_stickyInnerD:
+  offs_head: [0.04512, -0.02879, -0.00104]
+  offs_tail: [0.04512, -0.02879, 0.00973]
+FRM_L_mouth_stickyInnerU:
+  offs_head: [0.03935, -0.01817, -0.02086]
+  offs_tail: [0.03935, -0.01817, -0.0101]
+FRM_L_mouth_stickyOuterD:
+  offs_head: [0.05272, -0.0297, -0.00232]
+  offs_tail: [0.05272, -0.0297, 0.00845]
+FRM_L_mouth_stickyOuterU:
+  offs_head: [0.04631, -0.02121, -0.02045]
+  offs_tail: [0.04631, -0.02121, -0.00969]
+FRM_L_mouth_stretch:
+  offs_head: [0.1096, -0.02814, -0.00542]
+  offs_tail: [0.1096, -0.02814, 0.00535]
+FRM_L_mouth_stretchLipsClose:
+  offs_head: [0.10111, -0.02255, 0.02678]
+  offs_tail: [0.10111, -0.02255, 0.03754]
+FRM_L_mouth_suckBlow:
+  offs_head: [0.16583, -0.02602, 0.012]
+  offs_tail: [0.16583, -0.02602, 0.02276]
+FRM_L_mouth_thicknessD:
+  offs_head: [0.23707, -0.03092, 0.00626]
+  offs_tail: [0.23707, -0.03092, 0.01702]
+FRM_L_mouth_thicknessInwardD:
+  offs_head: [0.25033, -0.03092, 0.00626]
+  offs_tail: [0.25033, -0.03092, 0.01702]
+FRM_L_mouth_thicknessInwardU:
+  offs_head: [0.25059, -0.02931, 0.02293]
+  offs_tail: [0.25059, -0.02931, 0.0337]
+FRM_L_mouth_thicknessU:
+  offs_head: [0.23733, -0.02931, 0.02293]
+  offs_tail: [0.23733, -0.02931, 0.0337]
+FRM_L_mouth_tightenD:
+  offs_head: [0.00489, -0.03308, 0.0566]
+  offs_tail: [0.00489, -0.03308, 0.06737]
+FRM_L_mouth_tightenU:
+  offs_head: [0.00711, -0.03603, 0.07818]
+  offs_tail: [0.00711, -0.03603, 0.08894]
+FRM_L_mouth_towardsD:
+  offs_head: [0.04113, -0.01437, -0.01828]
+  offs_tail: [0.04113, -0.01437, -0.00751]
+FRM_L_mouth_towardsU:
+  offs_head: [0.04079, -0.01375, -0.00584]
+  offs_tail: [0.04079, -0.01375, 0.00493]
+FRM_L_mouth_upperLipRaise:
+  offs_head: [0.10263, -0.02339, 0.0122]
+  offs_tail: [0.10263, -0.02339, 0.02297]
+FRM_L_neck_mastoidContract:
+  offs_head: [0.03658, -0.03195, 0.06922]
+  offs_tail: [0.03658, -0.03195, 0.07998]
+FRM_L_neck_stretch:
+  offs_head: [0.03233, -0.0342, 0.07128]
+  offs_tail: [0.03233, -0.0342, 0.08205]
+FRM_L_nose:
+  offs_head: [0.1045, -0.02233, 0.03788]
+  offs_tail: [0.1045, -0.02233, 0.04864]
+FRM_L_nose_nasolabialDeepen:
+  offs_head: [0.28384, -0.02602, 0.05439]
+  offs_tail: [0.28384, -0.02602, 0.06516]
+FRM_L_nose_wrinkleUpper:
+  offs_head: [0.12869, -0.00927, 0.02963]
+  offs_tail: [0.12869, -0.00927, 0.0404]
+FRM_R_brow_down:
+  offs_head: [0.10713, -0.00621, 0.04099]
+  offs_tail: [0.10713, -0.00621, 0.05176]
+FRM_R_brow_lateral:
+  offs_head: [0.08329, -0.00356, 0.03125]
+  offs_tail: [0.08329, -0.00356, 0.04202]
+FRM_R_brow_raiseIn:
+  offs_head: [0.10678, -0.00461, 0.04239]
+  offs_tail: [0.10678, -0.00461, 0.05316]
+FRM_R_brow_raiseOut:
+  offs_head: [0.08995, -0.00515, 0.03678]
+  offs_tail: [0.08995, -0.00515, 0.04755]
+FRM_R_ear_up:
+  offs_head: [0.05359, -0.00706, 0.00437]
+  offs_tail: [0.05359, -0.00706, 0.01514]
+FRM_R_eye:
+  offs_head: [0.08742, -0.00643, 0.01595]
+  offs_tail: [0.08742, -0.00643, 0.02671]
+FRM_R_eye_blink:
+  offs_head: [0.07545, -0.00346, 0.01519]
+  offs_tail: [0.07545, -0.00346, 0.02595]
+FRM_R_eye_border:
+  offs_head: [0.24674, -0.02416, 0.08085]
+  offs_tail: [0.24674, -0.02416, 0.09162]
+FRM_R_eye_cheekRaise:
+  offs_head: [0.06475, -0.0088, 0.00743]
+  offs_tail: [0.06475, -0.0088, 0.0182]
+FRM_R_eye_eyelidD:
+  offs_head: [0.23634, -0.02417, 0.07394]
+  offs_tail: [0.23634, -0.02417, 0.0847]
+FRM_R_eye_eyelidU:
+  offs_head: [0.23634, -0.02417, 0.08702]
+  offs_tail: [0.23634, -0.02417, 0.09779]
+FRM_R_eye_faceScrunch:
+  offs_head: [0.24605, -0.02416, 0.09525]
+  offs_tail: [0.24605, -0.02416, 0.10601]
+FRM_R_eye_lidPress:
+  offs_head: [0.0697, -0.00398, 0.01774]
+  offs_tail: [0.0697, -0.00398, 0.02851]
+FRM_R_eye_pupil:
+  offs_head: [0.08865, -0.00343, 0.02048]
+  offs_tail: [0.08865, -0.00343, 0.03124]
+FRM_R_eye_squintInner:
+  offs_head: [0.07033, -0.02053, 0.04241]
+  offs_tail: [0.07033, -0.02053, 0.05317]
+FRM_R_eyelashes_tweakerIn:
+  offs_head: [0.25762, -0.02416, 0.08263]
+  offs_tail: [0.25762, -0.02416, 0.0934]
+FRM_R_eyelashes_tweakerOut:
+  offs_head: [0.25235, -0.02417, 0.08262]
+  offs_tail: [0.25235, -0.02417, 0.09338]
+FRM_R_jaw_ChinRaiseD:
+  offs_head: [0.1007, -0.0297, -0.02451]
+  offs_tail: [0.1007, -0.0297, -0.01374]
+FRM_R_jaw_ChinRaiseU:
+  offs_head: [0.09558, -0.03507, -0.02552]
+  offs_tail: [0.09558, -0.03507, -0.01476]
+FRM_R_jaw_chinCompress:
+  offs_head: [0.07246, -0.03409, -0.02098]
+  offs_tail: [0.07246, -0.03409, -0.01022]
+FRM_R_jaw_clench:
+  offs_head: [0.09564, -0.01674, -0.02917]
+  offs_tail: [0.09564, -0.01674, -0.01841]
+FRM_R_mouth_corner:
+  offs_head: [0.30236, -0.02784, 0.04588]
+  offs_tail: [0.30236, -0.02784, 0.05665]
+FRM_R_mouth_cornerDepress:
+  offs_head: [0.07394, -0.02339, -0.00425]
+  offs_tail: [0.07394, -0.02339, 0.00652]
+FRM_R_mouth_cornerPull:
+  offs_head: [0.07443, -0.02166, 0.00413]
+  offs_tail: [0.07443, -0.02166, 0.0149]
+FRM_R_mouth_cornerShapnessD:
+  offs_head: [0.17844, -0.04155, 0.19769]
+  offs_tail: [0.17844, -0.04155, 0.20846]
+FRM_R_mouth_cornerShapnessU:
+  offs_head: [0.27193, -0.02931, 0.02293]
+  offs_tail: [0.27193, -0.02931, 0.0337]
+FRM_R_mouth_dimple:
+  offs_head: [0.06939, -0.0218, -0.00032]
+  offs_tail: [0.06939, -0.0218, 0.01045]
+FRM_R_mouth_funnelD:
+  offs_head: [0.06901, -0.01445, -0.01976]
+  offs_tail: [0.06901, -0.01445, -0.009]
+FRM_R_mouth_funnelU:
+  offs_head: [0.06827, -0.01607, -0.00756]
+  offs_tail: [0.06827, -0.01607, 0.0032]
+FRM_R_mouth_lipBiteD:
+  offs_head: [0.05628, -0.01637, -0.00594]
+  offs_tail: [0.05628, -0.01637, 0.00483]
+FRM_R_mouth_lipBiteU:
+  offs_head: [0.0468, 0.01015, -0.0166]
+  offs_tail: [0.0468, 0.01015, -0.00583]
+FRM_R_mouth_lipSticky:
+  offs_head: [0.02962, -0.00768, -0.00339]
+  offs_tail: [0.02962, -0.00768, 0.00737]
+FRM_R_mouth_lipsBlow:
+  offs_head: [0.15167, -0.0321, -0.02799]
+  offs_tail: [0.15167, -0.0321, -0.01722]
+FRM_R_mouth_lipsPressD:
+  offs_head: [0.00721, -0.02989, 0.05571]
+  offs_tail: [0.00721, -0.02989, 0.06647]
+FRM_R_mouth_lipsPressU:
+  offs_head: [0.05015, -0.0121, -0.04471]
+  offs_tail: [0.05015, -0.0121, -0.03394]
+FRM_R_mouth_lipsRollD:
+  offs_head: [0.25862, -0.03092, 0.00626]
+  offs_tail: [0.25862, -0.03092, 0.01702]
+FRM_R_mouth_lipsRollU:
+  offs_head: [0.25907, -0.02931, 0.02293]
+  offs_tail: [0.25907, -0.02931, 0.0337]
+FRM_R_mouth_lipsTogetherD:
+  offs_head: [0.05749, -0.03471, 0.09716]
+  offs_tail: [0.05749, -0.03471, 0.10793]
+FRM_R_mouth_lipsTogetherU:
+  offs_head: [0.05933, -0.03749, 0.11858]
+  offs_tail: [0.05933, -0.03749, 0.12935]
+FRM_R_mouth_lipsTowardsTeethD:
+  offs_head: [0.21722, -0.02603, 0.03571]
+  offs_tail: [0.21722, -0.02603, 0.04648]
+FRM_R_mouth_lipsTowardsTeethU:
+  offs_head: [0.21722, -0.02603, 0.05203]
+  offs_tail: [0.21722, -0.02603, 0.0628]
+FRM_R_mouth_lowerLipDepress:
+  offs_head: [0.08874, -0.02848, -0.00966]
+  offs_tail: [0.08874, -0.02848, 0.0011]
+FRM_R_mouth_pressD:
+  offs_head: [0.07633, -0.03545, 0.10129]
+  offs_tail: [0.07633, -0.03545, 0.11206]
+FRM_R_mouth_pressU:
+  offs_head: [0.07884, -0.03646, 0.12246]
+  offs_tail: [0.07884, -0.03646, 0.13323]
+FRM_R_mouth_purseD:
+  offs_head: [0.04858, -0.01426, -0.01853]
+  offs_tail: [0.04858, -0.01426, -0.00776]
+FRM_R_mouth_purseU:
+  offs_head: [0.04807, -0.01439, -0.00628]
+  offs_tail: [0.04807, -0.01439, 0.00448]
+FRM_R_mouth_pushPullD:
+  offs_head: [0.20007, -0.04155, 0.2]
+  offs_tail: [0.20007, -0.04155, 0.21077]
+FRM_R_mouth_pushPullU:
+  offs_head: [0.29363, -0.02931, 0.02091]
+  offs_tail: [0.29363, -0.02931, 0.03168]
+FRM_R_mouth_sharpCornerPull:
+  offs_head: [0.08257, -0.02193, 0.0081]
+  offs_tail: [0.08257, -0.02193, 0.01886]
+FRM_R_mouth_stickyInnerD:
+  offs_head: [0.03648, -0.01556, 0.0083]
+  offs_tail: [0.03648, -0.01556, 0.01907]
+FRM_R_mouth_stickyInnerU:
+  offs_head: [0.02727, -0.01483, -0.01958]
+  offs_tail: [0.02727, -0.01483, -0.00881]
+FRM_R_mouth_stickyOuterD:
+  offs_head: [0.02877, -0.01556, 0.0083]
+  offs_tail: [0.02877, -0.01556, 0.01907]
+FRM_R_mouth_stickyOuterU:
+  offs_head: [0.02262, -0.01208, -0.01752]
+  offs_tail: [0.02262, -0.01208, -0.00675]
+FRM_R_mouth_stretch:
+  offs_head: [0.08224, -0.02486, -0.00798]
+  offs_tail: [0.08224, -0.02486, 0.00279]
+FRM_R_mouth_stretchLipsClose:
+  offs_head: [0.09312, -0.02233, 0.02666]
+  offs_tail: [0.09312, -0.02233, 0.03743]
+FRM_R_mouth_suckBlow:
+  offs_head: [0.02938, -0.01719, 0.00929]
+  offs_tail: [0.02938, -0.01719, 0.02006]
+FRM_R_mouth_thicknessD:
+  offs_head: [0.23201, -0.03092, 0.00626]
+  offs_tail: [0.23201, -0.03092, 0.01702]
+FRM_R_mouth_thicknessInwardD:
+  offs_head: [0.24528, -0.03092, 0.00626]
+  offs_tail: [0.24528, -0.03092, 0.01702]
+FRM_R_mouth_thicknessInwardU:
+  offs_head: [0.24573, -0.02931, 0.02293]
+  offs_tail: [0.24573, -0.02931, 0.0337]
+FRM_R_mouth_thicknessU:
+  offs_head: [0.23246, -0.02931, 0.02293]
+  offs_tail: [0.23246, -0.02931, 0.0337]
+FRM_R_mouth_tightenD:
+  offs_head: [0.00346, -0.03339, 0.05576]
+  offs_tail: [0.00346, -0.03339, 0.06652]
+FRM_R_mouth_tightenU:
+  offs_head: [0.069, -0.01437, -0.0459]
+  offs_tail: [0.069, -0.01437, -0.03513]
+FRM_R_mouth_towardsD:
+  offs_head: [0.02882, -0.0121, -0.01709]
+  offs_tail: [0.02882, -0.0121, -0.00632]
+FRM_R_mouth_towardsU:
+  offs_head: [0.02708, -0.01357, -0.00571]
+  offs_tail: [0.02708, -0.01357, 0.00505]
+FRM_R_mouth_upperLipRaise:
+  offs_head: [0.09078, -0.0227, 0.01188]
+  offs_tail: [0.09078, -0.0227, 0.02264]
+FRM_R_neck_mastoidContract:
+  offs_head: [0.01155, -0.03288, 0.06374]
+  offs_tail: [0.01155, -0.03288, 0.07451]
+FRM_R_neck_stretch:
+  offs_head: [0.01549, -0.0333, 0.06783]
+  offs_tail: [0.01549, -0.0333, 0.0786]
+FRM_R_nose:
+  offs_head: [0.08987, -0.02233, 0.03788]
+  offs_tail: [0.08987, -0.02233, 0.04864]
+FRM_R_nose_nasolabialDeepen:
+  offs_head: [0.26235, -0.02602, 0.05439]
+  offs_tail: [0.26235, -0.02602, 0.06516]
+FRM_R_nose_wrinkleUpper:
+  offs_head: [0.1013, -0.00395, 0.02423]
+  offs_tail: [0.1013, -0.00395, 0.035]
+FRM_WMmultipliers:
+  offs_head: [0.04805, -0.02835, 0.0522]
+  offs_tail: [0.04805, -0.02835, 0.06297]
+FRM_chinRaise:
+  offs_head: [0.10335, -0.03046, -0.0182]
+  offs_tail: [0.10335, -0.03046, -0.00743]
+FRM_convergenceGUI:
+  offs_head: [-0.00049, -0.28313, 0.03577]
+  offs_tail: [-0.00049, -0.27236, 0.03577]
+FRM_convergenceSwitch:
+  offs_head: [-0.01116, -0.32256, 0.03577]
+  offs_tail: [-0.01116, -0.31179, 0.03577]
+FRM_cornerSharpness:
+  offs_head: [0.27538, -0.02931, 0.01515]
+  offs_tail: [0.27538, -0.02931, 0.02592]
+FRM_faceGUI:
+  offs_head: [0.02338, -0.03403, 0.06779]
+  offs_tail: [0.02338, -0.03403, 0.07856]
+FRM_faceTweakersGUI:
+  offs_head: [0.16645, -0.03734, 0.09667]
+  offs_tail: [0.16645, -0.03734, 0.10744]
+FRM_funnel:
+  offs_head: [0.07524, -0.01607, -0.0144]
+  offs_tail: [0.07524, -0.01607, -0.00363]
+FRM_lipBite:
+  offs_head: [0.05521, 0.0106, -0.0272]
+  offs_tail: [0.05521, 0.0106, -0.01644]
+FRM_lipsBlow:
+  offs_head: [0.07741, -0.04002, 0.13444]
+  offs_tail: [0.07741, -0.04002, 0.1452]
+FRM_lipsPress:
+  offs_head: [0.00559, -0.03344, 0.06443]
+  offs_tail: [0.00559, -0.03344, 0.07519]
+FRM_lipsPushPull:
+  offs_head: [0.20748, -0.04155, 0.20725]
+  offs_tail: [0.20748, -0.04155, 0.21802]
+FRM_lipsRoll:
+  offs_head: [0.26148, -0.02931, 0.01515]
+  offs_tail: [0.26148, -0.02931, 0.02592]
+FRM_lipsShift:
+  offs_head: [0.31697, -0.02931, 0.04717]
+  offs_tail: [0.31697, -0.02931, 0.05794]
+FRM_lipsTogether:
+  offs_head: [0.06366, -0.035, 0.10821]
+  offs_tail: [0.06366, -0.035, 0.11897]
+FRM_lipsTowardsTeeth:
+  offs_head: [0.22353, -0.02603, 0.04233]
+  offs_tail: [0.22353, -0.02603, 0.0531]
+FRM_lookAtSwitch:
+  offs_head: [0.05386, -0.03146, 0.06563]
+  offs_tail: [0.05386, -0.03146, 0.07639]
+FRM_mouthSuck:
+  offs_head: [0.0737, -0.03517, 0.10912]
+  offs_tail: [0.0737, -0.03517, 0.11989]
+FRM_mouthTighten:
+  offs_head: [0.00702, -0.03406, 0.06527]
+  offs_tail: [0.00702, -0.03406, 0.07604]
+FRM_mouth_press:
+  offs_head: [0.08384, -0.03563, 0.11183]
+  offs_tail: [0.08384, -0.03563, 0.12259]
+FRM_neck_digastricUpDown:
+  offs_head: [0.0223, -0.03057, 0.06038]
+  offs_tail: [0.0223, -0.03057, 0.07115]
+FRM_neck_throatExhaleInhale:
+  offs_head: [0.01888, -0.031, 0.0594]
+  offs_tail: [0.01888, -0.031, 0.07017]
+FRM_neck_throatUpDown:
+  offs_head: [0.02772, -0.02952, 0.06109]
+  offs_tail: [0.02772, -0.02952, 0.07186]
+FRM_oh:
+  offs_head: [0.0468, -0.01375, -0.01264]
+  offs_tail: [0.0468, -0.01375, -0.00188]
+FRM_purse:
+  offs_head: [0.05515, -0.01375, -0.01264]
+  offs_tail: [0.05515, -0.01375, -0.00188]
+FRM_rigLogicSwitch:
+  offs_head: [0.05574, -0.0312, 0.07357]
+  offs_tail: [0.05574, -0.0312, 0.08433]
+FRM_switches:
+  offs_head: [0.07022, -0.03517, 0.09918]
+  offs_tail: [0.07022, -0.03517, 0.10994]
+FRM_thickness:
+  offs_head: [0.23487, -0.02931, 0.01515]
+  offs_tail: [0.23487, -0.02931, 0.02592]
+FRM_thicknessInward:
+  offs_head: [0.24814, -0.02931, 0.01515]
+  offs_tail: [0.24814, -0.02931, 0.02592]
+FRM_tongue:
+  offs_head: [0.16103, -0.03, -0.02103]
+  offs_tail: [0.16103, -0.03, -0.01026]
+FRM_towards:
+  offs_head: [0.03381, -0.01375, -0.01264]
+  offs_tail: [0.03381, -0.01375, -0.00188]
+GRP_L_eyeAim:
+  offs_head: [0.03189, -0.28757, 0.03664]
+  offs_tail: [0.03189, -0.2768, 0.03664]
+GRP_L_eye_faceScrunch:
+  offs_head: [0.30134, -0.02602, 0.08257]
+  offs_tail: [0.30134, -0.02602, 0.09334]
+GRP_R_eyeAim:
+  offs_head: [-0.03159, -0.2872, 0.03664]
+  offs_tail: [-0.03159, -0.27644, 0.03664]
+GRP_R_eye_faceScrunch:
+  offs_head: [0.24674, -0.02416, 0.08085]
+  offs_tail: [0.24674, -0.02416, 0.09162]
+GRP_browGUI:
+  offs_head: [0.11852, -0.01135, 0.04579]
+  offs_tail: [0.11852, -0.01135, 0.05656]
+GRP_chinGUI:
+  offs_head: [0.10335, -0.03046, -0.0182]
+  offs_tail: [0.10335, -0.03046, -0.00743]
+GRP_convergenceGUI:
+  offs_head: [-0.00049, -0.28313, 0.03577]
+  offs_tail: [-0.00049, -0.27236, 0.03577]
+GRP_earGUI:
+  offs_head: [0.09716, -0.02233, 0.03576]
+  offs_tail: [0.09716, -0.02233, 0.04653]
+GRP_eyeGUI:
+  offs_head: [0.09716, -0.02233, 0.05746]
+  offs_tail: [0.09716, -0.02233, 0.06823]
+GRP_faceAndEyesAimFollowHeadGUI:
+  offs_head: [0.11812, -0.0032, 0.0017]
+  offs_tail: [0.11812, -0.0032, 0.01246]
+GRP_faceTweakersGUI:
+  offs_head: [0.17889, -0.04155, 0.19331]
+  offs_tail: [0.17889, -0.04155, 0.20408]
+GRP_jawGUI:
+  offs_head: [0.10441, -0.02938, -0.02952]
+  offs_tail: [0.10441, -0.02938, -0.01875]
+GRP_lipsControlsGUI:
+  offs_head: [0.05007, -0.01375, -0.01264]
+  offs_tail: [0.05007, -0.01375, -0.00188]
+GRP_mouthGUI:
+  offs_head: [0.09652, -0.02339, -0.00081]
+  offs_tail: [0.09652, -0.02339, 0.00996]
+GRP_mouthStickyGUI:
+  offs_head: [0.02338, -0.03403, 0.06779]
+  offs_tail: [0.02338, -0.03403, 0.07856]
+GRP_neckGUI:
+  offs_head: [0.02323, -0.03354, 0.06563]
+  offs_tail: [0.02323, -0.03354, 0.0764]
+GRP_noseGUI:
+  offs_head: [0.08987, -0.02233, 0.03788]
+  offs_tail: [0.08987, -0.02233, 0.04864]
+GRP_switchesGUI:
+  offs_head: [0.07022, -0.03517, 0.09918]
+  offs_tail: [0.07022, -0.03517, 0.10994]
+GRP_tongueGUI:
+  offs_head: [0.09652, -0.02339, -0.00049]
+  offs_tail: [0.09652, -0.02339, 0.01028]
+GRP_tweakersGUI:
+  offs_head: [0.25196, -0.04526, 0.22208]
+  offs_tail: [0.25196, -0.04526, 0.23285]
+LOC_C_eyeDriver:
+  offs_head: [-0.00041, 0.03887, 0.04514]
+  offs_tail: [-0.00041, 0.03887, 0.0559]
+LOC_L_eyeAimUp:
+  offs_head: [0.00943, 0.02667, -0.0049]
+  offs_tail: [0.00943, 0.02667, 0.00586]
+LOC_R_eyeAimUp:
+  offs_head: [-0.00943, 0.027, -0.0048]
+  offs_tail: [-0.00943, 0.027, 0.00596]
+TEXT_OH:
+  offs_head: [0.05531, -0.01437, -0.02717]
+  offs_tail: [0.05531, -0.01437, -0.0164]
+TEXT_convergence:
+  offs_head: [-0.00387, -0.3209, 0.03577]
+  offs_tail: [-0.00387, -0.31013, 0.03577]
+TEXT_cornerSharpness:
+  offs_head: [0.27538, -0.02931, 0.0368]
+  offs_tail: [0.27538, -0.02931, 0.04757]
+TEXT_eyelashes:
+  offs_head: [0.25196, -0.04526, 0.22208]
+  offs_tail: [0.25196, -0.04526, 0.23285]
+TEXT_eyelids:
+  offs_head: [0.1213, -0.00638, -0.07542]
+  offs_tail: [0.1213, -0.00638, -0.06466]
+TEXT_faceScrunch:
+  offs_head: [0.25196, -0.04526, 0.22208]
+  offs_tail: [0.25196, -0.04526, 0.23285]
+TEXT_funnel:
+  offs_head: [0.06991, -0.02837, -0.01499]
+  offs_tail: [0.06991, -0.02837, -0.00423]
+TEXT_lipBite:
+  offs_head: [0.0334, -0.0121, -0.03357]
+  offs_tail: [0.0334, -0.0121, -0.0228]
+TEXT_lipsBlow:
+  offs_head: [0.16028, -0.0321, -0.02599]
+  offs_tail: [0.16028, -0.0321, -0.01523]
+TEXT_lipsPress:
+  offs_head: [0.05224, -0.01437, -0.03489]
+  offs_tail: [0.05224, -0.01437, -0.02413]
+TEXT_lipsPushPull:
+  offs_head: [0.30102, -0.02931, 0.03139]
+  offs_tail: [0.30102, -0.02931, 0.04215]
+TEXT_lipsRoll:
+  offs_head: [0.26173, -0.02818, 0.03504]
+  offs_tail: [0.26173, -0.02818, 0.04581]
+TEXT_lipsShift:
+  offs_head: [0.31697, -0.02931, 0.04717]
+  offs_tail: [0.31697, -0.02931, 0.05794]
+TEXT_lipsTogether:
+  offs_head: [0.06878, -0.03883, 0.12694]
+  offs_tail: [0.06878, -0.03883, 0.13771]
+TEXT_lipsTowardsTeeth:
+  offs_head: [0.22353, -0.02603, 0.04233]
+  offs_tail: [0.22353, -0.02603, 0.0531]
+TEXT_mouthPress:
+  offs_head: [0.07609, -0.03517, 0.10912]
+  offs_tail: [0.07609, -0.03517, 0.11989]
+TEXT_mouthSticky:
+  offs_head: [0.10287, 0.03537, -0.03623]
+  offs_tail: [0.10287, 0.03537, -0.02547]
+TEXT_mouthSuck:
+  offs_head: [0.07071, -0.03533, 0.09342]
+  offs_tail: [0.07071, -0.03533, 0.10418]
+TEXT_mouthTighten:
+  offs_head: [0.07147, -0.01437, -0.03434]
+  offs_tail: [0.07147, -0.01437, -0.02358]
+TEXT_nasolabial:
+  offs_head: [0.25196, -0.04526, 0.22208]
+  offs_tail: [0.25196, -0.04526, 0.23285]
+TEXT_neckStretch:
+  offs_head: [0.02338, -0.03403, 0.07577]
+  offs_tail: [0.02338, -0.03403, 0.08653]
+TEXT_purse:
+  offs_head: [0.04317, -0.01556, 0.00133]
+  offs_tail: [0.04317, -0.01556, 0.0121]
+TEXT_switches:
+  offs_head: [0.05576, -0.03146, 0.0698]
+  offs_tail: [0.05576, -0.03146, 0.08057]
+TEXT_teeth:
+  offs_head: [0.24443, -0.02602, 0.05921]
+  offs_tail: [0.24443, -0.02602, 0.06997]
+TEXT_thickness:
+  offs_head: [0.24237, -0.02602, 0.0337]
+  offs_tail: [0.24237, -0.02602, 0.04446]
+TEXT_tongue:
+  offs_head: [0.16103, -0.03, -0.02103]
+  offs_tail: [0.16103, -0.03, -0.01026]
+TEXT_tongueThick:
+  offs_head: [0.22172, -0.02931, 0.01733]
+  offs_tail: [0.22172, -0.02931, 0.0281]
+TEXT_towards:
+  offs_head: [0.025, -0.01327, 0.00536]
+  offs_tail: [0.025, -0.01327, 0.01613]
+TEXT_tweakers:
+  offs_head: [0.17818, -0.04155, 0.17251]
+  offs_tail: [0.17818, -0.04155, 0.18328]
 abdomen:
-  offs_head: [0.0, 0.0005, -0.00014]
-  offs_tail: [-0.01492, -0.10163, 0.00573]
+  connected: true
+  offs_head: [0.00036, -0.09245, 0.00261]
+  offs_tail: [-0.01292, -0.10204, 0.00585]
 abdomen.001:
-  offs_tail: [0.0, -0.00125, -2.0e-05]
-ae_ax_ah_01_FACS:
-  offs_head: [0.16595, -0.03805, 0.3974]
-  offs_tail: [0.16595, -0.03805, 0.43399]
-ao_03_FACS:
-  offs_head: [0.16654, -0.02244, 0.33494]
-  offs_tail: [0.16654, -0.02244, 0.37153]
-aw_09_FACS:
-  offs_head: [0.13969, -0.02664, 0.16182]
-  offs_tail: [0.13969, -0.02664, 0.19841]
-ay_11_FACS:
-  offs_head: [0.13211, -0.02816, 0.10706]
-  offs_tail: [0.13211, -0.02816, 0.14364]
+  offs_head: [0.0, 0.09303, -0.0016]
+  offs_tail: [0.0, -0.00136, 0.00157]
 breast.L:
   axis_z: [-1.0, 0.0, 0.5]
 breast.R:
   axis_z: [1.0, 0.0, 0.5]
-brow.B.L:
-  bb_in_axis_z: [0.0, -1.0, 0.0]
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_head: [-0.0012, 0.00107, 0.00049]
-  offs_tail: [-0.0003, 0.00027, 1.0e-05]
-brow.B.L.001:
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_tail: [-0.00044, 0.00153, 3.0e-05]
-brow.B.L.002:
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_tail: [-0.00029, 0.00106, 0.00096]
-brow.B.L.003:
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_tail: [-0.00379, 0.00317, -0.00117]
-brow.B.L.004:
-  offs_head: [-0.00379, 0.00317, -0.00117]
-  offs_tail: [-0.00058, 0.00076, -0.00042]
-brow.B.R:
-  bb_in_axis_z: [0.0, -1.0, 0.0]
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_head: [0.0012, 0.00107, 0.00049]
-  offs_tail: [0.0003, 0.00027, 1.0e-05]
-brow.B.R.001:
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_tail: [0.00044, 0.00153, 3.0e-05]
-brow.B.R.002:
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_tail: [0.00029, 0.00106, 0.00096]
-brow.B.R.003:
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_tail: [0.00379, 0.00317, -0.00117]
-brow.B.R.004:
-  offs_head: [0.00379, 0.00317, -0.00117]
-  offs_tail: [0.00058, 0.00076, -0.00042]
-brow.T.L:
-  bb_out_axis_z: [1.0, -1.0, 0.0]
-  offs_head: [0.00123, -0.00049, 0.00021]
-  offs_tail: [0.00027, -0.00011, -1.0e-05]
-brow.T.L.001:
-  bb_out_axis_z: [0.5, -1.0, 0.0]
-  offs_head: [0.00027, -0.00011, -1.0e-05]
-brow.T.L.002:
-  bb_out_axis_z: [0.25, -1.0, 0.0]
-  offs_tail: [-8.0e-05, 0.00022, 9.0e-05]
-brow.T.L.003:
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_head: [-8.0e-05, 0.00022, 9.0e-05]
-  offs_tail: [0.0, 0.00077, 2.0e-05]
-brow.T.R:
-  bb_out_axis_z: [-1.0, -1.0, 0.0]
-  offs_head: [-0.00123, -0.00049, 0.00021]
-  offs_tail: [-0.00027, -0.00011, -1.0e-05]
-brow.T.R.001:
-  bb_out_axis_z: [-0.5, -1.0, 0.0]
-  offs_head: [-0.00027, -0.00011, -1.0e-05]
-brow.T.R.002:
-  bb_out_axis_z: [-0.25, -1.0, 0.0]
-  offs_tail: [8.0e-05, 0.00023, 9.0e-05]
-brow.T.R.003:
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_head: [8.0e-05, 0.00023, 9.0e-05]
-  offs_tail: [-0.0, 0.00077, 2.0e-05]
-brow_glue.B.L.002:
-  offs_head: [-0.00044, 0.00153, 3.0e-05]
-brow_glue.B.R.002:
-  offs_head: [0.00044, 0.00153, 3.0e-05]
-cheek.B.L:
-  bb_in_axis_z: [1.0, -1.0, 0.0]
-  bb_out_axis_z: [1.0, -1.0, 0.0]
-  offs_head: [0.00025, -0.00034, -6.0e-05]
-  offs_tail: [0.0012, -0.00053, -0.00044]
-cheek.B.L.001:
-  bb_out_axis_z: [1.0, -1.0, 0.0]
-  offs_tail: [0.00123, -0.00049, 0.00021]
-cheek.B.R:
-  bb_in_axis_z: [-1.0, -1.0, 0.0]
-  bb_out_axis_z: [-1.0, -1.0, 0.0]
-  offs_head: [-0.00025, -0.00034, -6.0e-05]
-  offs_tail: [-0.0012, -0.00053, -0.00044]
-cheek.B.R.001:
-  bb_out_axis_z: [-1.0, -1.0, 0.0]
-  offs_tail: [-0.00123, -0.00049, 0.00021]
-cheek.T.L:
-  bb_in_axis_z: [1.0, -1.0, 0.0]
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_head: [0.00123, -0.00049, 0.00021]
-  offs_tail: [0.00075, -0.00127, 0.00022]
-cheek.T.L.001:
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_tail: [-0.00058, 0.00076, -0.00042]
-cheek.T.R:
-  bb_in_axis_z: [-1.0, -1.0, 0.0]
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_head: [-0.00123, -0.00049, 0.00021]
-  offs_tail: [-0.00075, -0.00127, 0.00022]
-cheek.T.R.001:
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_tail: [0.00058, 0.00076, -0.00042]
-cheek_glue.T.L.001:
-  offs_head: [0.00075, -0.00127, 0.00022]
-  offs_tail: [0.0012, -0.00053, -0.00044]
-cheek_glue.T.R.001:
-  offs_head: [-0.00075, -0.00127, 0.00022]
-  offs_tail: [-0.0012, -0.00053, -0.00044]
-chin:
-  offs_head: [-0.0, -0.0007, -0.0018]
-  offs_tail: [-0.0, -0.0009, -0.00035]
-chin.001:
-  offs_tail: [-0.0, -0.00072, 9.0e-05]
-chin.L:
-  offs_tail: [0.00025, -0.00034, -6.0e-05]
-chin.R:
-  offs_tail: [-0.00025, -0.00034, -6.0e-05]
-chin_end_glue.001:
-  offs_head: [-0.0, -0.00072, 9.0e-05]
-  offs_tail: [-0.0, 0.00076, -6.0e-05]
-d_t_n_19_FACS:
-  offs_head: [0.11561, -0.03228, -0.01738]
-  offs_tail: [0.11561, -0.03228, 0.01921]
-ear.L:
-  bb_in_axis_z: [1.0, 0.0, 0.0]
-  bb_out_axis_z: [1.0, 0.0, 0.0]
-  offs_head: [0.00039, -0.00021, 1.0e-05]
-  offs_tail: [0.00071, -0.00073, 0.00042]
-ear.L.001:
-  bb_out_axis_z: [1.0, 0.0, 0.0]
-  offs_head: [0.00071, -0.00073, 0.00042]
-  offs_tail: [0.00074, 0.00033, 0.00045]
-ear.L.002:
-  bb_out_axis_z: [1.0, 0.0, 0.0]
-  offs_head: [0.00074, 0.00033, 0.00045]
-  offs_tail: [0.00013, -0.00015, 3.0e-05]
-ear.L.003:
-  bb_out_axis_z: [1.0, 0.0, 0.0]
-  offs_tail: [-0.00048, -0.00164, -0.0025]
-ear.L.004:
-  bb_out_axis_z: [1.0, 0.0, 0.0]
-  offs_head: [-0.00048, -0.00164, -0.0025]
-  offs_tail: [0.00039, -0.00021, 1.0e-05]
-ear.R:
-  bb_in_axis_z: [-1.0, 0.0, 0.0]
-  bb_out_axis_z: [-1.0, 0.0, 0.0]
-  offs_head: [-0.00039, -0.00021, 1.0e-05]
-  offs_tail: [-0.00071, -0.00073, 0.00042]
-ear.R.001:
-  bb_out_axis_z: [-1.0, 0.0, 0.0]
-  offs_head: [-0.00071, -0.00073, 0.00042]
-  offs_tail: [-0.00074, 0.00033, 0.00045]
-ear.R.002:
-  bb_out_axis_z: [-1.0, 0.0, 0.0]
-  offs_head: [-0.00074, 0.00033, 0.00045]
-  offs_tail: [-0.00013, -0.00015, 3.0e-05]
-ear.R.003:
-  bb_out_axis_z: [-1.0, 0.0, 0.0]
-  offs_tail: [0.00048, -0.00164, -0.0025]
-ear.R.004:
-  bb_out_axis_z: [-1.0, 0.0, 0.0]
-  offs_head: [0.00048, -0.00164, -0.0025]
-  offs_tail: [-0.00039, -0.00021, 1.0e-05]
-er_05_FACS:
-  offs_head: [0.15701, -0.02368, 0.27548]
-  offs_tail: [0.15701, -0.02368, 0.31207]
-ey_eh_uh_04_FACS:
-  offs_head: [0.15701, -0.02368, 0.31053]
-  offs_tail: [0.15701, -0.02368, 0.34712]
-eye.L:
-  offs_head: [7.0e-05, -0.00123, 1.0e-05]
-  offs_tail: [0.0, 0.0004, 0.0]
-eye.R:
-  offs_head: [-7.0e-05, -0.00123, 1.0e-05]
-  offs_tail: [-0.0, 0.0004, 0.0]
 f_index.01.L:
   connected: 1
 f_index.01.R:
@@ -289,229 +1288,23 @@ f_ring.01.L:
   connected: 1
 f_ring.01.R:
   connected: 1
-f_v_18_FACS:
-  offs_head: [0.10699, -0.04237, -0.02529]
-  offs_tail: [0.10699, -0.04237, 0.0113]
-forehead.L:
-  offs_head: [0.00035, -0.00153, 0.00065]
-  offs_tail: [-8.0e-05, 0.00022, 9.0e-05]
-forehead.L.001:
-  offs_head: [0.00101, -0.00131, 0.00058]
-forehead.L.002:
-  offs_head: [0.00021, -0.00013, 5.0e-05]
-  offs_tail: [0.00027, -0.00011, -1.0e-05]
-forehead.R:
-  offs_head: [-0.00035, -0.00153, 0.00065]
-  offs_tail: [8.0e-05, 0.00023, 9.0e-05]
-forehead.R.001:
-  offs_head: [-0.00101, -0.00131, 0.00058]
-forehead.R.002:
-  offs_head: [-0.00021, -0.00013, 5.0e-05]
-  offs_tail: [-0.00027, -0.00011, -1.0e-05]
-h_12_FACS:
-  offs_head: [0.13211, -0.02816, 0.07807]
-  offs_tail: [0.13211, -0.02816, 0.11466]
 heel.02.L:
   offs_tail: [0.00011, 6.0e-05, -0.00012]
 heel.02.R:
   offs_head: [-0.0006, -0.00018, 0.00478]
   offs_tail: [-0.00011, 6.0e-05, -0.00012]
-jaw:
-  offs_tail: [-0.0, -0.0007, -0.0018]
-jaw.L:
-  bb_in_axis_z: [1.0, -1.0, 0.0]
-  bb_out_axis_z: [1.0, -1.0, 0.0]
-  offs_tail: [0.00115, -0.00013, -0.00082]
-jaw.L.001:
-  bb_out_axis_z: [1.0, -1.0, 0.0]
-  offs_tail: [0.00177, -0.00165, -0.00136]
-jaw.R:
-  offs_tail: [-0.00115, -0.00013, -0.00082]
-jaw.R.001:
-  bb_out_axis_z: [-1.0, -1.0, 0.0]
-  offs_tail: [-0.00177, -0.00165, -0.00136]
-jaw_master:
-  offs_head: [-0.00041, 0.01242, 0.00681]
-  offs_tail: [-0.0, -0.0007, -0.0018]
-k_g_ng_20_FACS:
-  offs_head: [0.02622, -0.05314, 0.088]
-  offs_tail: [0.02622, -0.05314, 0.12458]
 knee.L:
   align: shin.L
-  offs_tail: [-1.0e-05, 0.00015, 5.0e-05]
 knee.R:
   align: shin.R
-  offs_tail: [1.0e-05, 0.00015, 5.0e-05]
-l_14_FACS:
-  offs_head: [0.12283, -0.01974, 0.03927]
-  offs_tail: [0.12283, -0.01974, 0.07586]
-lid.B.L:
-  bb_in_axis_z: [0.0, -1.0, 0.0]
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_head: [-0.00151, -0.00097, -0.00037]
-  offs_tail: [0.00014, 0.00019, 7.0e-05]
-lid.B.L.001:
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_tail: [-2.0e-05, 0.00022, 0.00021]
-lid.B.L.002:
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_tail: [-0.00038, 0.0004, 0.00021]
-lid.B.L.003:
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_tail: [-0.00046, 0.00064, 0.00042]
-lid.B.R:
-  bb_in_axis_z: [0.0, -1.0, 0.0]
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_head: [0.00151, -0.00097, -0.00037]
-  offs_tail: [-0.00014, 0.00019, 7.0e-05]
-lid.B.R.001:
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_tail: [2.0e-05, 0.00022, 0.00021]
-lid.B.R.002:
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_tail: [0.00038, 0.0004, 0.00021]
-lid.B.R.003:
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_tail: [0.00046, 0.00064, 0.00042]
-lid.T.L:
-  bb_in_axis_z: [0.0, -1.0, 0.0]
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_head: [-0.00046, 0.00064, 0.00042]
-  offs_tail: [0.00021, -7.0e-05, 0.00019]
-lid.T.L.001:
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-lid.T.L.002:
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_tail: [-0.00022, -6.0e-05, 0.00011]
-lid.T.L.003:
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_tail: [-0.00151, -0.00097, -0.00037]
-lid.T.R:
-  offs_head: [0.00046, 0.00064, 0.00042]
-  offs_tail: [-0.00021, -7.0e-05, 0.00019]
-lid.T.R.002:
-  offs_tail: [0.00022, -6.0e-05, 0.00011]
-lid.T.R.003:
-  offs_tail: [0.00151, -0.00097, -0.00037]
-lid_glue.B.L.002:
-  offs_head: [-2.0e-05, 0.00022, 0.00021]
-  offs_tail: [0.00075, -0.00127, 0.00022]
-lid_glue.B.R.002:
-  offs_head: [2.0e-05, 0.00022, 0.00021]
-  offs_tail: [-0.00075, -0.00127, 0.00022]
-lip.B.L:
-  bb_in_axis_z: [0.0, -1.0, 0.0]
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_head: [-0.0, 0.00076, -6.0e-05]
-  offs_tail: [9.0e-05, -0.00012, -0.00014]
-lip.B.L.001:
-  bb_out_axis_z: [1.0, -1.0, 0.0]
-  offs_tail: [0.00025, -0.00034, -6.0e-05]
-lip.B.R:
-  bb_in_axis_z: [0.0, -1.0, 0.0]
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_head: [0.0, 0.00076, -6.0e-05]
-  offs_tail: [-9.0e-05, -0.00012, -0.00014]
-lip.B.R.001:
-  bb_out_axis_z: [-1.0, -1.0, 0.0]
-  offs_tail: [-0.00025, -0.00034, -6.0e-05]
-lip.T.L:
-  bb_in_axis_z: [0.0, -1.0, 0.0]
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_tail: [0.00012, -0.0003, -7.0e-05]
-lip.T.L.001:
-  bb_out_axis_z: [1.0, -1.0, 0.0]
-  offs_tail: [0.00025, -0.00034, -6.0e-05]
-lip.T.R:
-  bb_in_axis_z: [0.0, -1.0, 0.0]
-  bb_out_axis_z: [0.0, -1.0, 0.0]
-  offs_tail: [-0.00012, -0.0003, -7.0e-05]
-lip.T.R.001:
-  bb_out_axis_z: [-1.0, -1.0, 0.0]
-  offs_tail: [-0.00025, -0.00034, -6.0e-05]
-nose:
-  offs_head: [0.0, 0.00077, 2.0e-05]
-  offs_tail: [-1.0e-05, -0.00152, 0.00108]
-nose.001:
-  offs_tail: [-3.0e-05, -0.00175, 0.00056]
-nose.002:
-  offs_head: [-3.0e-05, -0.00175, 0.00056]
-  offs_tail: [0.00021, 0.00085, 0.00119]
-nose.003:
-  offs_tail: [0.00021, 0.00181, 0.00129]
-nose.004:
-  offs_head: [0.00021, 0.00181, 0.00129]
-  offs_tail: [-0.0, -0.00047, 9.0e-05]
-nose.L:
-  offs_tail: [0.00079, -0.00042, -0.00014]
-nose.L.001:
-  offs_head: [0.00079, -0.00042, -0.00014]
-  offs_tail: [-3.0e-05, -0.00175, 0.00056]
-nose.R:
-  offs_tail: [-0.00079, -0.00042, -0.00014]
-nose.R.001:
-  offs_head: [-0.00079, -0.00042, -0.00014]
-  offs_tail: [3.0e-05, -0.00175, 0.00056]
-nose_end_glue.004:
-  offs_head: [-0.0, -0.00047, 9.0e-05]
-nose_glue.004:
-  offs_head: [0.00021, 0.00181, 0.00129]
-nose_glue.L.001:
-  offs_head: [0.00079, -0.00042, -0.00014]
-  offs_tail: [0.00012, -0.0003, -7.0e-05]
-nose_glue.R.001:
-  offs_head: [-0.00079, -0.00042, -0.00014]
-  offs_tail: [-0.00012, -0.0003, -7.0e-05]
-nose_master:
-  offs_head: [-0.00645, 0.00329, -0.00223]
-  offs_tail: [0.0, -0.0049, -0.00297]
-ow_08_FACS:
-  offs_head: [0.14807, -0.02512, 0.18696]
-  offs_tail: [0.14807, -0.02512, 0.22354]
-oy_10_FACS:
-  offs_head: [0.13969, -0.02664, 0.13283]
-  offs_tail: [0.13969, -0.02664, 0.16942]
-p_b_m_21_FACS:
-  offs_head: [0.02354, -0.04462, 0.06161]
-  offs_tail: [0.02354, -0.04462, 0.0982]
-pupil.L:
-  offs_head: [0.0, 0.0009, -0.0]
-  offs_tail: [-0.00011, 0.00071, -0.0001]
-pupil.R:
-  offs_head: [0.0, 0.0009, 0.0]
-  offs_tail: [0.00011, 0.00071, -0.0001]
-r_13_FACS:
-  offs_head: [0.1258, -0.02944, 0.0587]
-  offs_tail: [0.1258, -0.02944, 0.09529]
-s_z_15_FACS:
-  offs_head: [0.11997, -0.02042, 0.01753]
-  offs_tail: [0.11997, -0.02042, 0.05412]
-sh_ch_jh_zh_16_FACS:
-  offs_head: [0.10752, -0.0412, 0.03479]
-  offs_tail: [0.10752, -0.0412, 0.07137]
 shoulder.L:
   axis_z: [0.0, 0.0, 1.0]
-  offs_head: [-6.0e-05, 7.0e-05, -8.0e-05]
 shoulder.R:
   axis_z: [0.0, 0.0, 1.0]
-  offs_head: [6.0e-05, 7.0e-05, -8.0e-05]
+spine.001:
+  offs_tail: [0.00036, -0.09245, 0.00261]
 spine.004:
-  connected: 1
-spine.006:
-  offs_tail: [0.0002, -0.0002, 0.00298]
-teeth.B:
-  offs_head: [0.0, -0.00043, -0.00122]
-  offs_tail: [0.0, -0.00095, 0.00017]
-teeth.T:
-  offs_head: [0.0, 0.00073, -0.00055]
-  offs_tail: [0.0, 0.00199, 0.00221]
-temple.L:
-  offs_head: [-0.0006, 0.00011, 0.0]
-temple.R:
-  offs_head: [0.0006, 0.00011, 0.0]
-th_dh_17_FACS:
-  offs_head: [0.10775, -0.0397, 0.00183]
-  offs_tail: [0.10775, -0.0397, 0.03841]
+  connected: true
 thumb.02.L:
   offs_tail: [0.00029, 0.00014, 0.00037]
 thumb.02.R:
@@ -524,20 +1317,7 @@ toe_bend.L:
   connected: 1
 toe_bend.R:
   connected: 1
-tongue:
-  offs_head: [0.0, 0.00149, -0.00282]
-  offs_tail: [0.0, 0.00097, -0.00567]
-tongue.001:
-  offs_tail: [0.0, 0.00064, -0.00593]
-tongue.002:
-  offs_tail: [0.0001, 0.00178, 0.00052]
 upper_arm.L:
   connected: 1
 upper_arm.R:
   connected: 1
-w_uw_07_FACS:
-  offs_head: [0.14807, -0.02512, 0.21789]
-  offs_tail: [0.14807, -0.02512, 0.25448]
-y_iy_ih_ix_06_FACS:
-  offs_head: [0.15701, -0.02368, 0.2465]
-  offs_tail: [0.15701, -0.02368, 0.28308]

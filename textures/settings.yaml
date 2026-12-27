@@ -1,5 +1,4 @@
 sclera_col.<UDIM>: Linear
-sclera_rough.<UDIM>: Linear
 sclera_disp.<UDIM>: Linear
 skin_light_col.<UDIM>: Linear
 skin_dark_col.<UDIM>: Linear
@@ -12,3 +11,4 @@ iris_col.<UDIM>: Linear
 iris_rough.<UDIM>: Linear
 iris_disp.<UDIM>: Linear
 age_skin_disp.<UDIM>: Linear
+tileable_skin_disp: Non-Color

@@ -10,7 +10,6 @@ default_armature: rigify
 default_texture_set: 4K
 
 hair_library: hair.blend
-hair_obj: hair-src
 hairstyles:
     - Eve
     - Back1
@@ -32,6 +31,28 @@ hairstyles:
     - mind_eyebrows_13
     - mind_eyebrows_14
     - SlickedBack
+
+hair_curve_objects:
+    Eve: Eve
+    Back1: Back1
+    Bob: Bob
+    Combover_zoro_d: Combover_zoro_d
+    SceneHair_1_O4saken: SceneHair_1_O4saken
+    mind_eyebrows_01: mind_eyebrows_01
+    mind_eyebrows_02: mind_eyebrows_02
+    mind_eyebrows_03: mind_eyebrows_03
+    mind_eyebrows_04: mind_eyebrows_04
+    mind_eyebrows_05: mind_eyebrows_05
+    mind_eyebrows_06: mind_eyebrows_06
+    mind_eyebrows_07: mind_eyebrows_07
+    mind_eyebrows_08: mind_eyebrows_08
+    mind_eyebrows_09: mind_eyebrows_09
+    mind_eyebrows_10: mind_eyebrows_10
+    mind_eyebrows_11_Default: mind_eyebrows_11_Default
+    mind_eyebrows_12: mind_eyebrows_12
+    mind_eyebrows_13: mind_eyebrows_13
+    mind_eyebrows_14: mind_eyebrows_14
+    SlickedBack: SlickedBack
 custom_morph_order: true
 randomize_excl_regex: ^(Age|Fantasy).*$
 recurse_materials: true
